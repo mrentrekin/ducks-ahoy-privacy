@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ducks Ahoy! Support</title>
+<style>
+  :root {
+    --ground: #F2F1ED;
+    --card: #FFFFFF;
+    --ink: #17191F;
+    --muted: #5C6068;
+    --rule: #E2E0DA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #131418;
+      --card: #1C1E24;
+      --ink: #F2F1ED;
+      --muted: #9BA0A9;
+      --rule: #2C2F37;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 16px 96px;
+    background: var(--ground);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    background: var(--card);
+    border-radius: 22px;
+    padding: 40px 36px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.06);
+  }
+  h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h2 { font-size: 19px; margin: 34px 0 10px; letter-spacing: -0.01em; }
+  p, li { color: var(--ink); }
+  .date { color: var(--muted); font-size: 15px; margin: 0 0 28px; }
+  .lede {
+    font-size: 19px;
+    border-left: 3px solid var(--ink);
+    padding-left: 16px;
+    margin: 0 0 8px;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: inherit; }
+  footer {
+    margin-top: 36px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 15px;
+  }
+  @media (max-width: 520px) {
+    body { padding: 28px 12px 64px; }
+    main { padding: 28px 22px; border-radius: 18px; }
+    h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Ducks Ahoy! Support</h1>
+<p class="lede">Row under the animals, catch them as they leap, and bring them home before dark.</p>
+<h2>How do I steer?</h2>
+<p>Tap where you want the boat to go, or swipe. If you would rather drag, open Menu and set Rowing to Drag.</p>
+<h2>How do I reach the next place?</h2>
+<p>Finish the ten levels, then beat the boss. Against a boss, every animal has to make it home.</p>
+<h2>Can I change the music or the squeaks?</h2>
+<p>Yes. Both are in Menu, along with the choice of animals.</p>
+<h2>Can I start over?</h2>
+<p>On the map, tap the circular arrow beside the name of your voyage. Easy, Medium and Hard are saved separately.</p>
+<h2>Something else?</h2>
+<p>Write to <a href="mailto:info@mindfullcounseling.org">info@mindfullcounseling.org</a> and say which device you are using.</p>
+<footer><a href="index.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
